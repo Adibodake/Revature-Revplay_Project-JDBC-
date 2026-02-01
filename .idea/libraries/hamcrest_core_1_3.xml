@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="hamcrest-core-1.3">
+    <CLASSES>
+      <root url="jar://D:/Aditya/Revature Practice/RevProject/Jar files/hamcrest-core-1.3.jar!/" />
+      <root url="jar://D:/Aditya/Revature Practice/RevProject/Jar files/junit-4.13.2.jar!/" />
+      <root url="jar://D:/Aditya/Revature Practice/RevProject/Jar files/log4j-api-2.22.1.jar!/" />
+      <root url="jar://D:/Aditya/Revature Practice/RevProject/Jar files/log4j-core-2.22.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
